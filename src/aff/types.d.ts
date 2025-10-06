@@ -2,13 +2,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this
  * file, You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-import type { Trie } from "../trie"
-import type { Affix, Prefix, Suffix } from "./affix"
-import type { CompoundPattern } from "./compound-pattern"
-import type { CompoundRule } from "./compound-rule"
-import type { ConvTable } from "./conv-table"
-import type { PhonetTable } from "./phonet-table"
-import type { RepPattern } from "./rep-pattern"
+import type { Trie } from "../trie.js"
+import type { Affix, Prefix, Suffix } from "./affix.js"
+import type { CompoundPattern } from "./compound-pattern.js"
+import type { CompoundRule } from "./compound-rule.js"
+import type { ConvTable } from "./conv-table.js"
+import type { PhonetTable } from "./phonet-table.js"
+import type { RepPattern } from "./rep-pattern.js"
 
 /**
  * A flag is just a string label for some special property. This may mark a
